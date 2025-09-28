@@ -1,0 +1,20 @@
+<main class="container-xxl pt-5 mt-5">
+    <section class="d-flex border border-4 rounded-4 shadow-lg bg-light">
+        <div class="p-5">
+            <img class="rounded rounded-circle img-fluid" src="images/{{persona.imagen}}" alt="imagen-perfil"> 
+        </div>
+        <div class="px-5 py-5">
+            <h1 class="text-end border-bottom border-5 border-primary pb-3">{{persona.nombre}} {{persona.apellido}} <i class="bi bi-person-check text-success"></i></h1>
+            <p class="fs-5 py-3 text-end">{{persona.descripcion}}</p>
+            <h4 class="text-end text-primary">Last Projects <i class="bi bi-stack"></i></h4>
+            <hr class="border-primary">
+            <ul class="list-unstyled text-primary">
+                {{#each persona.proyectos}}
+                <li>
+                    <h6 class="card-title fs-5 text-end">{{this.nombre}}</h6>
+                </li>
+                {{/each}}
+            </ul>
+        </div>
+    </section>
+</main>

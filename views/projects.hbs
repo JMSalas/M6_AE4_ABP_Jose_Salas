@@ -1,0 +1,21 @@
+ <main class="container-xxl">
+    <section class="px-5">
+        <h1 class="text-center py-3 border-bottom border-4 border-black my-3">Projects</h1>
+        <ul class="list-unstyled mt-5">
+            {{#each proyectos}}
+            <li class="px-0 mb-5 py-0 border border-4 bg-light shadow-lg">
+                <div class="row g-0">
+                    <div class="col-md-3">
+                        <img src="images/{{this.imagen}}" class="img-fluid" alt="...">
+                    </div>
+                    <div class="col-md-9 p-4">
+                        <h3 class="fs-2 text-center">{{this.nombre}}</h5>
+                        <hr>
+                        <p>{{this.descripcion}}</p>
+                    </div>
+                </div>
+            </li>
+            {{/each}}
+        </ul>
+    </section>
+ </main>
